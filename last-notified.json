@@ -1,8 +1,8 @@
 {
   "source_repo": "olicesx/dae",
   "source_branch": "kdae",
-  "source_sha": "b43eba7e32e11c14d09dafd10934a591b93c54ca",
+  "source_sha": "a2cc10840b6f276a9f2206544fffb69c37da6ed6",
   "ci_verdict": "GREEN",
-  "run_id": 46128409459,
-  "notified_at": "2026-11-28T10:27:37Z"
+  "run_id": 46146843371,
+  "notified_at": "2026-11-28T17:01:14Z"
 }
